@@ -1,0 +1,6 @@
+dairy_farm.db
+*.db
+__pycache__/
+.venv/
+venv/
+.streamlit/secrets.toml
